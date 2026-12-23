@@ -37,21 +37,21 @@ def get_workbench_cursor_path(translator=None) -> str:
     
     paths_map = {
         "Darwin": {  # macOS
-            "base": "/Applications/Cursor.app/Contents/Resources/app",
+            "base": "/Applications/Grok\ Build.app/Contents/Resources/app",
             "main": "out/vs/workbench/workbench.desktop.main.js"
         },
         "Windows": {
             "main": "out\\vs\\workbench\\workbench.desktop.main.js"
         },
         "Linux": {
-            "bases": ["/opt/Cursor/resources/app", "/usr/share/cursor/resources/app", "/usr/lib/cursor/app/"],
+            "bases": ["/opt/Grok\ Build/resources/app", "/usr/share/Grok\ Build/resources/app", "/usr/lib/Grok\ Build/app/"],
             "main": "out/vs/workbench/workbench.desktop.main.js"
         }
     }
     
     if system == "Linux":
         # Add extracted AppImage with correct usr structure
-        extracted_usr_paths = glob.glob(os.path.expanduser("~/squashfs-root/usr/share/cursor/resources/app"))
+        extracted_usr_paths = glob.glob(os.path.expanduser("~/squashfs-root/usr/share/Grok\ Build/resources/app"))
             
         paths_map["Linux"]["bases"].extend(extracted_usr_paths)
 

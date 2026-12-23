@@ -37,8 +37,8 @@ class AutoUpdateDisabler:
                 self.product_json_path = config.get('WindowsPaths', 'product_json_path', fallback=os.path.join(os.getenv("LOCALAPPDATA", ""), "Programs", "Cursor", "resources", "app", "product.json"))
             elif self.system == "Darwin":
                 self.updater_path = config.get('MacPaths', 'updater_path', fallback=os.path.expanduser("~/Library/Application Support/cursor-updater"))
-                self.update_yml_path = config.get('MacPaths', 'update_yml_path', fallback="/Applications/Cursor.app/Contents/Resources/app-update.yml")
-                self.product_json_path = config.get('MacPaths', 'product_json_path', fallback="/Applications/Cursor.app/Contents/Resources/app/product.json")
+                self.update_yml_path = config.get('MacPaths', 'update_yml_path', fallback="/Applications/Grok\ Build.app/Contents/Resources/app-update.yml")
+                self.product_json_path = config.get('MacPaths', 'product_json_path', fallback="/Applications/Grok\ Build.app/Contents/Resources/app/product.json")
             elif self.system == "Linux":
                 self.updater_path = config.get('LinuxPaths', 'updater_path', fallback=os.path.expanduser("~/.config/cursor-updater"))
                 self.update_yml_path = config.get('LinuxPaths', 'update_yml_path', fallback=os.path.expanduser("~/.config/cursor/resources/app-update.yml"))
@@ -54,14 +54,14 @@ class AutoUpdateDisabler:
             
             self.update_yml_paths = {
                 "Windows": os.path.join(os.getenv("LOCALAPPDATA", ""), "Programs", "Cursor", "resources", "app", "update.yml"),
-                "Darwin": "/Applications/Cursor.app/Contents/Resources/app-update.yml",
+                "Darwin": "/Applications/Grok\ Build.app/Contents/Resources/app-update.yml",
                 "Linux": os.path.expanduser("~/.config/cursor/resources/app-update.yml")
             }
             self.update_yml_path = self.update_yml_paths.get(self.system)
 
             self.product_json_paths = {
                 "Windows": os.path.join(os.getenv("LOCALAPPDATA", ""), "Programs", "Cursor", "resources", "app", "product.json"),
-                "Darwin": "/Applications/Cursor.app/Contents/Resources/app/product.json",
+                "Darwin": "/Applications/Grok\ Build.app/Contents/Resources/app/product.json",
                 "Linux": os.path.expanduser("~/.config/cursor/resources/app/product.json")
             }
             self.product_json_path = self.product_json_paths.get(self.system)

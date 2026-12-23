@@ -49,7 +49,7 @@ def get_product_json_path(translator=None):
             product_json_path = os.path.join(cursor_path, "product.json")
     
     elif system == "Darwin":  # macOS
-        product_json_path = "/Applications/Cursor.app/Contents/Resources/app/product.json"
+        product_json_path = "/Applications/Grok\ Build.app/Contents/Resources/app/product.json"
     
     elif system == "Linux":
         # Try multiple common paths

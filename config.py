@@ -80,10 +80,10 @@ def setup_config(translator=None):
                 'storage_path': os.path.abspath(os.path.expanduser("~/Library/Application Support/Cursor/User/globalStorage/storage.json")),
                 'sqlite_path': os.path.abspath(os.path.expanduser("~/Library/Application Support/Cursor/User/globalStorage/state.vscdb")),
                 'machine_id_path': os.path.expanduser("~/Library/Application Support/Cursor/machineId"),
-                'cursor_path': "/Applications/Cursor.app/Contents/Resources/app",
+                'cursor_path': "/Applications/Grok\ Build.app/Contents/Resources/app",
                 'updater_path': os.path.expanduser("~/Library/Application Support/cursor-updater"),
-                'update_yml_path': "/Applications/Cursor.app/Contents/Resources/app-update.yml",
-                'product_json_path': "/Applications/Cursor.app/Contents/Resources/app/product.json"
+                'update_yml_path': "/Applications/Grok\ Build.app/Contents/Resources/app-update.yml",
+                'product_json_path': "/Applications/Grok\ Build.app/Contents/Resources/app/product.json"
             }
             # Create storage directory
             os.makedirs(os.path.dirname(default_config['MacPaths']['storage_path']), exist_ok=True)

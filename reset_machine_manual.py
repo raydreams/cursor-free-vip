@@ -46,7 +46,7 @@ def get_cursor_paths(translator=None) -> Tuple[str, str]:
     
     # Default paths for different systems
     default_paths = {
-        "Darwin": "/Applications/Cursor.app/Contents/Resources/app",
+        "Darwin": "/Applications/Grok\ Build.app/Contents/Resources/app",
         "Windows": os.path.join(os.getenv("LOCALAPPDATA", ""), "Programs", "Cursor", "resources", "app"),
         "Linux": ["/opt/Cursor/resources/app", "/usr/share/cursor/resources/app", os.path.expanduser("~/.local/share/cursor/resources/app"), "/usr/lib/cursor/app/"]
     }
@@ -191,7 +191,7 @@ def get_workbench_cursor_path(translator=None) -> str:
     
     paths_map = {
         "Darwin": {  # macOS
-            "base": "/Applications/Cursor.app/Contents/Resources/app",
+            "base": "/Applications/Grok\ Build.app/Contents/Resources/app",
             "main": "out/vs/workbench/workbench.desktop.main.js"
         },
         "Windows": {
